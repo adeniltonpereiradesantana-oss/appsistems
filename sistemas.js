@@ -51,7 +51,7 @@ window.PORTAL_CONFIG = {
       nome: "Pessoal",
       icone: "users",
       sistemas: [
-        { id: "rh-inteligente",    nome: "RH Inteligente",      descricao: "Atestados e rotinas de DP.",                           url: "https://script.google.com/macros/s/AKfycbwQ1Aq5vkyBY9Jang7xoc_IeKzYS8q8ct9xZuwCLc_Yhmc9zow4LT68ZwtPUrF63n2R/exec" }
+        { id: "rh-inteligente",    nome: "RH Inteligente",      descricao: "Atestados e rotinas de DP.",                           url: "https://script.google.com/macros/s/AKfycbyi03IDherAY2a93RnTyHxTYaEUzKo1aCSRf7uhR_3d0OX-HTzdQvrRWxz-eIyGrZLj/exec" }
       ]
     },
     {
