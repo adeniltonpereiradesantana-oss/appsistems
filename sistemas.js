@@ -34,6 +34,7 @@ window.PORTAL_CONFIG = {
         { id: "nivel-servico",     nome: "Nível de Serviço",    descricao: "Lançamentos e indicadores por setor.",                   url: "https://script.google.com/macros/s/AKfycbywa4StgRAkHl4ZY_RA-pVdvyMnlNm4K18jvAmI1xol0T4Bka5UaZ7idTv50G0youEAwA/exec" },
         { id: "notas-fiscais",     nome: "Notas Fiscais",       descricao: "Registros de erros na separação de embalado",            url: "https://script.google.com/macros/s/AKfycbzFaDsOPTgRmrL9OYB4MhvHdKKILIeiyO3sr3Yecx-QL1InHrYdvwsODBCefacSfZnJ/exec"},
         { id: "recebimento",       nome: "Recebimento",         descricao: "Controle de recebimento de mercadorias.",                url: "https://script.google.com/macros/s/AKfycbz39eAVse0aALZ5ReNboeHwha8ZAze8g--Me2kt_KeYDcUmZnJQboPVd0_st-jO48BFBA/exec" },
+        { id: "ti",                nome: "TI",                  descricao: "Controle e manutenção",                                  url: "https://script.google.com/macros/s/AKfycbzRDxKZ0dhummtz0Oucr5TvLw_Llo4FaPaFGBLh3DzO8lfpjVbEGx7rpeMPGSCmQTaP2A/exec" },
         { id: "temperatura",       nome: "Temperatura",         descricao: "Registros de temperatura e umidade.",                    url: "https://adeniltonpereiradesantana-oss.github.io/temperatura/"}        
       ]
     },
@@ -52,6 +53,14 @@ window.PORTAL_CONFIG = {
       icone: "users",
       sistemas: [
         { id: "rh-inteligente",    nome: "RH Inteligente",      descricao: "Atestados e rotinas de DP.",                           url: "https://script.google.com/macros/s/AKfycbyi03IDherAY2a93RnTyHxTYaEUzKo1aCSRf7uhR_3d0OX-HTzdQvrRWxz-eIyGrZLj/exec" }
+      ]
+    },
+    {
+      id: "ti",
+      nome: "TI",
+      icone: "users",
+      sistemas: [
+        { id: "ti",    nome: "TI",      descricao: "Controle e manutenção",                           url: "https://script.google.com/macros/s/AKfycbzRDxKZ0dhummtz0Oucr5TvLw_Llo4FaPaFGBLh3DzO8lfpjVbEGx7rpeMPGSCmQTaP2A/exec" }
       ]
     },
     {
